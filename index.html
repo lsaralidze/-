@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ვაკანსიების ამერიკული გორაკები 🎢 — jobs.ge-ს ამბავი</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FFD23F;--p:#FF477E;--b:#1B1B3A;--c:#FFF6E0;--t:#2EC4B6;--w:#fff;--f:'Noto Sans Georgian',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--f);background:var(--c);color:var(--b);line-height:1.6;font-size:17px;overflow-x:hidden;
+background-image:radial-gradient(var(--b) 1px,transparent 1px);background-size:26px 26px;background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;background:var(--c);opacity:.93;z-index:-1}
+.box{border:4px solid var(--b);box-shadow:8px 8px 0 var(--b);border-radius:18px;background:var(--w)}
+.btn{font:inherit;font-weight:900;border:4px solid var(--b);background:var(--y);color:var(--b);padding:12px 22px;border-radius:14px;box-shadow:5px 5px 0 var(--b);cursor:pointer;transition:.12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--b)}.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--b)}
+.btn.on{background:var(--p);color:#fff}
+header{padding:70px 5vw 40px;max-width:1150px;margin:auto;position:relative}
+.stk{display:inline-block;background:var(--p);color:#fff;font-weight:900;padding:6px 16px;border:3px solid var(--b);border-radius:30px;transform:rotate(-3deg);box-shadow:4px 4px 0 var(--b);margin-bottom:22px}
+h1{font-size:clamp(40px,8.5vw,110px);line-height:1;font-weight:900;letter-spacing:-2px}
+h1 mark{background:var(--y);padding:0 .12em;border:4px solid var(--b);border-radius:14px;display:inline-block;transform:rotate(-2deg);box-shadow:6px 6px 0 var(--b)}
+h1 span{color:var(--p)}
+.sub{max-width:560px;margin-top:26px;font-size:19px}
+.fl{position:absolute;font-size:clamp(34px,6vw,70px);animation:fl 4s ease-in-out infinite;user-select:none}
+@keyframes fl{50%{transform:translateY(-18px) rotate(10deg)}}
+.mq{background:var(--b);color:var(--y);border-block:4px solid var(--b);overflow:hidden;white-space:nowrap;font-weight:900;font-size:20px;padding:12px 0;transform:rotate(-1.2deg);margin:30px -10px}
+.mq div{display:inline-block;padding-left:100%;animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-100%)}}
+section{max-width:1150px;margin:auto;padding:60px 5vw}
+.n{display:inline-block;background:var(--b);color:var(--y);font-weight:900;padding:2px 14px;border-radius:8px;margin-bottom:10px}
+h2{font-size:clamp(28px,5vw,56px);line-height:1.1;font-weight:900;margin-bottom:14px}
+.lead{max-width:680px;margin-bottom:28px}
+.pad{padding:30px}
+.src{font-size:13px;margin-top:18px;opacity:.7}
+/* თამაში */
+.game{background:var(--y)}
+.game .big{font-size:clamp(48px,9vw,100px);font-weight:900;line-height:1}
+input[type=range]{width:100%;accent-color:var(--p);height:34px;margin:14px 0}
+#res{margin-top:18px;font-weight:900;font-size:20px;min-height:60px}
+/* გორაკი */
+#coast{width:100%;height:auto;display:block}
+.lab{font:900 15px var(--f);fill:var(--b)}.mon{font:700 13px var(--f);fill:var(--b)}
+/* ვაფლი */
+.waf{display:grid;grid-template-columns:repeat(20,1fr);gap:6px;max-width:640px}
+.waf i{aspect-ratio:1;border:2px solid var(--b);border-radius:50%;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.8,.5,1),opacity .2s}
+.waf.go i{transform:scale(1)}.waf i.dim{opacity:.12}
+.c0{background:var(--t)}.c1{background:var(--y)}.c2{background:var(--p)}.c3{background:var(--b)}
+.row{display:flex;flex-wrap:wrap;gap:30px;align-items:flex-start}
+.leg{flex:1;min-width:240px;display:grid;gap:12px}
+.leg button{text-align:left;font:inherit;display:flex;gap:12px;align-items:center;background:var(--w);border:3px solid var(--b);border-radius:12px;padding:10px 14px;cursor:pointer;box-shadow:4px 4px 0 var(--b)}
+.leg button:hover{background:var(--c)}.leg b{display:block;font-weight:900}.leg small{font-size:13px}
+.leg u{width:22px;height:22px;border:3px solid var(--b);border-radius:50%;flex:none}
+/* ბრძოლა */
+.vs .bar{height:54px;border:4px solid var(--b);border-radius:12px;margin:8px 0 22px;background:var(--c);overflow:hidden}
+.vs .bar i{display:flex;align-items:center;padding-left:14px;font-weight:900;height:100%;width:0;transition:width 1s cubic-bezier(.3,1.4,.5,1);color:#fff}
+.tog{display:flex;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.drop{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px}
+.dc{flex:1;min-width:240px;padding:24px;text-align:center}
+.dc .big{font-size:60px;font-weight:900;line-height:1}
+.fall{display:inline-block;animation:fall 2s ease-in infinite}@keyframes fall{0%{transform:translateY(-12px)}60%,100%{transform:translateY(16px)}}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:10px}
+.g3 .box{padding:24px}.g3 .box:nth-child(1){transform:rotate(-1.5deg);background:var(--y)}.g3 .box:nth-child(2){transform:rotate(1.2deg);background:var(--t)}.g3 .box:nth-child(3){transform:rotate(-1deg);background:var(--p);color:#fff}
+.g3 h3{font-size:36px;font-weight:900;line-height:1.1}
+#pg{position:fixed;top:0;left:0;height:8px;width:0;background:var(--p);border-bottom:3px solid var(--b);z-index:50}
+.mood{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
+.mc{padding:18px;text-align:center;transition:.2s}.mc:hover{transform:translateY(-8px) rotate(-2deg)}
+.mc .e{font-size:54px;line-height:1.1;display:block}.mc b{font-size:30px;font-weight:900;display:block}.mc small{font-size:13px}
+.up{background:var(--t)}.dn{background:var(--p);color:#fff}.fl0{background:var(--y)}
+.stairs{display:flex;align-items:flex-end;gap:16px;height:320px}
+.st{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;text-align:center}
+.st i{width:100%;border:4px solid var(--b);border-radius:12px 12px 0 0;background:var(--y);height:0;transition:height 1s cubic-bezier(.3,1.3,.5,1)}
+.st:nth-child(2) i{background:var(--t)}.st:nth-child(3) i{background:var(--p)}.st:nth-child(4) i{background:var(--b)}
+.st b{font-size:22px;font-weight:900}.st small{display:block;font-size:12.5px;min-height:34px}.rkt{font-size:34px}
+.slow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:clamp(26px,5vw,48px);font-weight:900;margin-top:26px}
+.slow span{background:var(--y);border:4px solid var(--b);border-radius:12px;padding:0 14px;box-shadow:4px 4px 0 var(--b)}
+.q{padding:22px;margin-bottom:20px}.q p{font-weight:700;margin-bottom:12px}.q .btn{margin-right:10px}.q .an{margin-top:12px;font-weight:900}
+.cf{position:fixed;top:-30px;font-size:28px;pointer-events:none;z-index:60;animation:cf 2.4s ease-in forwards}
+@keyframes cf{to{transform:translateY(110vh) rotate(540deg)}}
+footer{background:var(--b);color:var(--c);padding:50px 5vw;margin-top:40px}
+footer div{max-width:1150px;margin:auto;font-size:14px}footer h3{color:var(--y);font-size:26px;margin-bottom:10px}
+footer a{color:var(--y)}footer li{margin:8px 0 8px 18px}
+.rv{opacity:0;transform:translateY(40px) rotate(1deg);transition:.7s}.rv.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+
+<header>
+  <div class="stk">jobs.ge · 2025–2026 · რეალური მონაცემები</div>
+  <h1>სამუშაო ბაზრის <mark>ამერიკული</mark> <span>გორაკები</span></h1>
+  <p class="sub">ვაკანსიები მაღლა-დაბლა დადის, ხელფასები კი ნელ-ნელა ზევით ადის. დაჯექი და გაჩვენებ, როგორ გამოიყურება ეს ყველაფერი jobs.ge-ს რიცხვებში.</p>
+  <span class="fl" style="right:8%;top:60px">🎢</span><span class="fl" style="right:22%;top:230px;animation-delay:1s">💼</span><span class="fl" style="right:4%;top:300px;animation-delay:2s">🚀</span>
+</header>
+
+<div class="mq"><div>🎟 2026 წლის ივნისი: 7,801 ვაკანსია &nbsp;•&nbsp; 💰 2,400+ ლარს იღებს 37.4% &nbsp;•&nbsp; 💻 IT: −21.8% თვიურად &nbsp;•&nbsp; 📈 ფინანსები: +4.9% თვიურად &nbsp;•&nbsp; 👥 1,024,954 ადამიანი იღებს ხელფასს &nbsp;•&nbsp; 🛒 გაყიდვები: 5,698 ვაკანსია სამ თვეში &nbsp;•&nbsp;</div></div>
+
+<section class="rv">
+  <span class="n">1. გამოიცანი</span>
+  <h2>რამდენი ვაკანსია გამოქვეყნდა ერთ თვეში?</h2>
+  <p class="lead">სანამ რიცხვებს გაჩვენებ, შენც სცადე. რამდენი ვაკანსია გამოქვეყნდა jobs.ge-ზე 2026 წლის ივნისში?</p>
+  <div class="box game pad">
+    <div class="big" id="gv">7,000</div>
+    <input type="range" id="gr" min="2000" max="15000" step="100" value="7000">
+    <button class="btn" id="gb">შემოწმება 🔍</button>
+    <div id="res"></div>
+  </div>
+</section>
+
+<section class="rv">
+  <span class="n">2. გორაკები</span>
+  <h2>ბაზარი, რომელიც აღმა-დაღმა დადის</h2>
+  <p class="lead">აი, თვიური ვაკანსიების რიცხვები გორაკის სახით. გაუშვი ვაგონი და ნახე, რამდენად მკვეთრია აღმართები.</p>
+  <div class="box pad">
+    <svg id="coast" viewBox="0 0 800 380"></svg>
+    <button class="btn" id="ride">გაუშვი ვაგონი 🚃</button>
+    <div class="src">გამოსახულია მხოლოდ ის თვეები, რომლებიც PMCG-ის ანგარიშებში პირდაპირ მივიღე (არა ყველა თვე). წყარო: PMCG „დასაქმების თრექერი“ (jobs.ge-ს მონაცემებით).</div>
+  </div>
+</section>
+
+<section class="rv">
+  <span class="n">3. შენობა</span>
+  <h2>1,024,954 ადამიანი ერთ შენობაში</h2>
+  <p class="lead">წარმოიდგინე ყველა, ვინც 2026 წლის ივნისში ხელფასს იღებდა. ყოველი წრე დაახლოებით 10,250 ადამიანია. დააჭირე კატეგორიას და დანარჩენი გაცრისფერდება.</p>
+  <div class="box pad"><div class="row">
+    <div class="waf" id="waf"></div>
+    <div class="leg" id="leg">
+      <button data-c="0"><u class="c0"></u><span><b>0–600 ლარი</b><small>10.8%</small></span></button>
+      <button data-c="1"><u class="c1"></u><span><b>600–2,399 ლარი</b><small>51.8% (გამოთვლილი)</small></span></button>
+      <button data-c="2"><u class="c2"></u><span><b>2,400–9,599 ლარი</b><small>34.1% (გამოთვლილი)</small></span></button>
+      <button data-c="3"><u class="c3"></u><span><b>9,600+ ლარი</b><small>3.3%</small></span></button>
+    </div></div>
+    <div class="src">2,400+ ლარს იღებს 37.4% (+4.6 პ.პ. 2025 ივნისთან). 0–600 ლარის წილი 1.5 პ.პ.-ით შემცირდა. გამოთვლილი ბრექეტები: 100 − 10.8 − 37.4 და 37.4 − 3.3. 100 წრეში მათი დამრგვალებული რაოდენობაა. წყარო: PMCG, 2026 ივნისი.</div>
+  </div>
+</section>
+
+<section class="rv vs">
+  <span class="n">4. ბრძოლა</span>
+  <h2>გაყიდვები ფინანსებს ეჯიბრება, IT კი ეცემა</h2>
+  <p class="lead">აირჩიე პერიოდი და ნახე, რომელი კატეგორია უფრო მეტ ვაკანსიას აქვეყნებს.</p>
+  <div class="box pad">
+    <div class="tog"><button class="btn" data-p="a">მარტი–მაისი</button><button class="btn on" data-p="b">აპრილი–ივნისი</button></div>
+    <b>🛒 გაყიდვები / შესყიდვები</b><div class="bar"><i id="vs1" style="background:var(--p)"></i></div>
+    <b>📊 ფინანსები / სტატისტიკა</b><div class="bar"><i id="vs2" style="background:var(--t)"></i></div>
+    <div class="src">წყარო: PMCG, „დასაქმების თრექერი“, 2026 მაისი და ივნისი.</div>
+  </div>
+  <div class="drop">
+    <div class="box dc" style="background:var(--p);color:#fff"><div class="big"><span class="fall">💻</span> −21.8%</div><p>IT და პროგრამირების ვაკანსიები ივნისში მაისთან შედარებით</p></div>
+    <div class="box dc" style="background:var(--t)"><div class="big">📈 +4.9%</div><p>ფინანსებისა და სტატისტიკის ვაკანსიები ივნისში მაისთან შედარებით</p></div>
+  </div>
+</section>
+
+<section class="rv">
+  <span class="n">5. განწყობა</span>
+  <h2>ბაზრის გუნება-განწყობის ბარომეტრი</h2>
+  <p class="lead">თითოეული თვე წინა წლის იმავე თვესთან შედარებით. ზოგჯერ ბაზარი ცეკვავს, ზოგჯერ კი ჩაფიქრებულია.</p>
+  <div class="mood" id="mood"></div>
+  <div class="src">წყარო: PMCG „დასაქმების თრექერი“, 2025 ივლისი, 2025 ოქტომბერი, 2026 მარტი, აპრილი, მაისი, ივნისი (ვაკანსიების წლიური ცვლილება).</div>
+</section>
+
+<section class="rv" id="rk">
+  <span class="n">6. რაკეტა</span>
+  <h2>ვაკანსიები იზრდება, მაგრამ რაკეტა ნელდება</h2>
+  <p class="lead">სამთვიანი პერიოდების ჯამური ვაკანსიები სულ უფრო მეტია. მაგრამ წლიური ზრდის ტემპი თანდათან მცირდება.</p>
+  <div class="box pad">
+    <div class="stairs">
+      <div class="st" data-h="88"><b>18,848</b><small>ნოე 25 – იან 26<br>წლიურად +8.9%</small><i></i></div>
+      <div class="st" data-h="91"><b>19,403</b><small>თებ – აპრ 26<br>წლიურად +5.8%</small><i></i></div>
+      <div class="st" data-h="95"><b>20,327</b><small>მარ – მაი 26<br>წლიურად +1.5%</small><i></i></div>
+      <div class="st" data-h="100"><b>21,341 <span class="rkt">🚀</span></b><small>აპრ – ივნ 26<br>წლიური % ამ ციტატაში არ იყო</small><i></i></div>
+    </div>
+    <div class="slow"><span>+8.9%</span>→<span>+5.8%</span>→<span>+1.5%</span></div>
+    <div class="src">სვეტები არ იწყება ნულიდან, რომ სხვაობები უკეთ ჩანდეს. წყაროები: Business Media Georgia (bm.ge) ნოემბერი–იანვრის მონაცემზე; Georgia Today თებერვალი–აპრილის მონაცემზე; PMCG „დასაქმების თრექერი“ 2026 მაისი და ივნისი.</div>
+  </div>
+</section>
+
+<section class="rv">
+  <span class="n">7. ქვიზი</span>
+  <h2>ჭეშმარიტია თუ მცდარი?</h2>
+  <p class="lead">შეამოწმე, რამდენი დაიმახსოვრე. პასუხები ზემოთ ნანახი ციფრებიდანაა.</p>
+  <div id="quiz"></div>
+  <div class="box pad" id="sc" style="background:var(--y);font-weight:900;font-size:22px">შედეგი: 0 / 4</div>
+</section>
+
+<section class="rv">
+  <span class="n">8. დასკვნა</span>
+  <h2>სამი რამ, რაც დაიმახსოვრე</h2>
+  <div class="g3">
+    <div class="box"><h3>+0.5%</h3><p>ივნისში ვაკანსიები წინა წლის ივნისს თითქმის გაუტოლდა: 7,801.</p></div>
+    <div class="box"><h3>37.4%</h3><p>ხელფასიანების თითქმის ორი მეხუთედი 2,400 ლარს ან მეტს იღებს.</p></div>
+    <div class="box"><h3>−21.8%</h3><p>IT ივნისში ყველაზე მკვეთრად დაეცა ვაკანსიების რაოდენობით.</p></div>
+  </div>
+</section>
+
+<footer><div>
+  <h3>წყაროები</h3>
+  <ul>
+    <li>PMCG Research Center, „დასაქმების თრექერი“ (jobs.ge-ს მონაცემებით): <a href="https://pmcg-i.com/app/uploads/2026/07/Employment-Tracker-Jun-2026-GEO.pdf">2026 ივნისი</a> · <a href="https://pmcg-i.com/app/uploads/2026/06/Employement-Tracker-May-2026-GEO.pdf">2026 მაისი</a> · <a href="https://pmcg-i.com/app/uploads/2025/11/Employement-Tracker-October-2025-GEO-1.pdf">2025 ოქტომბერი</a> · <a href="https://pmcg-i.com/app/uploads/2025/09/Employement-Tracker-July-2025-GEO.pdf">2025 ივლისი</a> · <a href="https://pmcg-i.com/app/uploads/2025/05/Employement-Tracker-Apr-2025-GEO.pdf">2025 აპრილი</a></li>
+    <li>Georgia Today: <a href="https://georgiatoday.ge/jobs-ge-vacancies-fall-8-1-in-april-logistics-sees-largest-monthly-drop/">Jobs.ge vacancies fall 8.1% in April</a> (2026 აპრილი: 6,234)</li>
+    <li>PMCG „დასაქმების თრექერი“, <a href="https://pmcg-i.com/?p=16695">2026 მარტი</a></li>
+    <li>Business Media Georgia: <a href="https://bm.ge/en/news/18848-job-vacancies-posted-on-jobsge-in-three-months-highest-demand-in-sales-and-finance">18,848 vacancies posted on Jobs.ge in three months</a> (2025 ნოემბერი – 2026 იანვარი)</li>
+    <li><a href="https://jobs.ge">jobs.ge</a></li>
+  </ul>
+  <!-- FLOURISH: თუ Flourish-ის გრაფიკს დაამატებ, ჩასვი აქ ან ნებისმიერ სექციაში:
+  <div class="flourish-embed flourish-chart" data-src="visualisation/შენი-ID"></div>
+  <script src="https://public.flourish.studio/resources/embed.js"></script> -->
+</div></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],fm=n=>n.toLocaleString('en-US');
+/* გამოცნობა */
+const gr=$('#gr'),gv=$('#gv');gr.oninput=()=>gv.textContent=fm(+gr.value);
+$('#gb').onclick=()=>{const g=+gr.value,t=7801,d=Math.abs(g-t),p=Math.round(d/t*100);
+ let m=d<=300?'🎯 საოცარია! თითქმის ზუსტად გამოიცანი.':d<=1000?'👏 კარგია, ახლოს იყავი.':g<t?'📉 ბევრად ნაკლები ივარაუდე. ბაზარი უფრო აქტიურია.':'📈 ზედმეტი ივარაუდე.';
+ $('#res').innerHTML=`${m}<br>სწორი პასუხი: <u>7,801</u>. შენი ვარაუდიდან სხვაობაა ${fm(d)} (${p}%).`};
+/* გორაკი */
+const D=[['აპრ 25',6577],['ივლ 25',8183],['ოქტ 25',7667],['აპრ 26',6234],['მაი 26',7306],['ივნ 26',7801]];
+const svg=$('#coast'),X=i=>60+i*136,Y=v=>320-(v-5800)/(8400-5800)*250,P=D.map((d,i)=>[X(i),Y(d[1])]);
+let dpath=`M${P[0]}`;for(let i=0;i<P.length-1;i++){const a=P[i-1]||P[i],b=P[i],c=P[i+1],e=P[i+2]||c;
+ dpath+=` C${b[0]+(c[0]-a[0])/6},${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6},${c[1]-(e[1]-b[1])/6} ${c}`}
+let h=`<path d="${dpath} L${P[5][0]},340 L${P[0][0]},340Z" fill="#FFD23F" opacity=".5"/><path id="trk" d="${dpath}" fill="none" stroke="#1B1B3A" stroke-width="8" stroke-linecap="round"/>`;
+P.forEach((p,i)=>{h+=`<line x1="${p[0]}" y1="${p[1]}" x2="${p[0]}" y2="340" stroke="#1B1B3A" stroke-width="3" stroke-dasharray="6 6"/><circle cx="${p[0]}" cy="${p[1]}" r="9" fill="${i<3?'#FF477E':'#2EC4B6'}" stroke="#1B1B3A" stroke-width="4"/><text class="lab" x="${p[0]}" y="${p[1]-20}" text-anchor="middle">${fm(D[i][1])}</text><text class="mon" x="${p[0]}" y="362" text-anchor="middle">${D[i][0]}</text>`});
+h+=`<text id="cart" font-size="40" text-anchor="middle">🚃</text>`;svg.innerHTML=h;
+const trk=$('#trk'),cart=$('#cart'),L=trk.getTotalLength();let raf;
+function ride(){cancelAnimationFrame(raf);const s=performance.now();(function f(t){const k=Math.min((t-s)/5000,1),pt=trk.getPointAtLength(L*k);cart.setAttribute('x',pt.x);cart.setAttribute('y',pt.y-8);if(k<1)raf=requestAnimationFrame(f)})(s)}
+$('#ride').onclick=ride;cart.setAttribute('x',P[0][0]);cart.setAttribute('y',P[0][1]-8);
+/* ვაფლი */
+const cl=[...Array(11).fill(0),...Array(52).fill(1),...Array(34).fill(2),...Array(3).fill(3)],w=$('#waf');
+cl.forEach((c,i)=>{const e=document.createElement('i');e.className='c'+c;e.dataset.c=c;e.style.transitionDelay=i*14+'ms';w.append(e)});
+let act=null;$$('#leg button').forEach(b=>b.onclick=()=>{act=act===b.dataset.c?null:b.dataset.c;$$('#waf i').forEach(i=>{i.style.transitionDelay='0ms';i.classList.toggle('dim',act!==null&&i.dataset.c!==act)})});
+/* ბრძოლა */
+const V={a:[5373,4302],b:[5698,4402]};
+function vs(p){$$('.tog .btn').forEach(b=>b.classList.toggle('on',b.dataset.p===p));
+ $('#vs1').style.width=V[p][0]/5698*100+'%';$('#vs1').textContent=fm(V[p][0]);$('#vs2').style.width=V[p][1]/5698*100+'%';$('#vs2').textContent=fm(V[p][1])}
+$$('.tog .btn').forEach(b=>b.onclick=()=>vs(b.dataset.p));
+/* განწყობა */
+const M=[['ივლ 25',-4.5],['ოქტ 25',2.1],['მარ 26',10.1],['აპრ 26',-5.2],['მაი 26',0.2],['ივნ 26',0.5]];
+$('#mood').innerHTML=M.map(([m,v])=>{const e=v>=5?'🤩':v>=1?'🙂':v>=0?'😐':v>=-5?'😟':'😰',c=v>=1?'up':v<0?'dn':'fl0';
+ return `<div class="box mc ${c}"><span class="e">${e}</span><b>${v>0?'+':''}${v}%</b><small>${m}</small></div>`}).join('');
+/* რაკეტა */
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){$$('.st').forEach((s,i)=>setTimeout(()=>s.querySelector('i').style.height=s.dataset.h*.62+'%',i*250));o.disconnect()}}),{threshold:.3}).observe($('#rk'));
+/* ქვიზი */
+const Q=[['2026 წლის ივნისში IT-ის ვაკანსიები მაისთან შედარებით გაიზარდა.',false,'მცდარია: ისინი 21.8%-ით შემცირდა.'],
+['2026 წლის მაისში ვაკანსიები აპრილზე 17.2%-ით მეტი იყო.',true,'სწორია: 7,306 ვაკანსია.'],
+['2026 წლის ივნისში ხელფასიანების 37.4% იღებდა 2,400 ლარს ან მეტს.',true,'სწორია, წლიურად +4.6 პროცენტული პუნქტით.'],
+['2026 წლის აპრილში ვაკანსიები მარტზე 8.1%-ით მეტი იყო.',false,'მცდარია: ისინი 8.1%-ით შემცირდა (6,234).']];
+let sc=0,dn=0;$('#quiz').innerHTML=Q.map((q,i)=>`<div class="box q"><p>${i+1}. ${q[0]}</p><button class="btn" data-i="${i}" data-a="1">✅ ჭეშმარიტია</button><button class="btn" data-i="${i}" data-a="0">❌ მცდარია</button><div class="an"></div></div>`).join('');
+$$('#quiz .btn').forEach(b=>b.onclick=()=>{const q=b.closest('.q');if(q.dataset.d)return;q.dataset.d=1;dn++;const i=+b.dataset.i,ok=(b.dataset.a==='1')===Q[i][1];if(ok){sc++;cf()}
+ q.querySelector('.an').textContent=(ok?'🎉 ':'🙈 ')+Q[i][2];q.style.background=ok?'#d9f7f3':'#ffe0ea';$('#sc').textContent=`შედეგი: ${sc} / 4`+(dn===4?(sc===4?' — ბაზრის ექსპერტი ხარ! 🏆':sc>=2?' — კარგია! 👏':' — კიდევ ერთხელ გადახედე. 😅'):'')});
+/* კონფეტი და პროგრესი */
+function cf(){for(let i=0;i<26;i++){const s=document.createElement('span');s.className='cf';s.textContent=['🎉','✨','💛','🎊'][i%4];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.5+'s';document.body.append(s);setTimeout(()=>s.remove(),3200)}}
+$('#gb').addEventListener('click',()=>{if(Math.abs(+gr.value-7801)<=300)cf()});
+addEventListener('scroll',()=>{$('#pg').style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+'%'});
+/* გამოჩენა */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('on');
+ if(e.target.contains(w))w.classList.add('go');if(e.target.classList.contains('vs'))vs('b');
+ if(e.target.contains(svg))setTimeout(ride,500);io.unobserve(e.target)}),{threshold:.25});
+$$('.rv').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
